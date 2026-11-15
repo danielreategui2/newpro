@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Ejercicio_unidad1",
+            "request": "launch",
+            "mainClass": "Ejercicio_unidad1",
+            "projectName": "Scripts C_378048b6"
+        },
+        {
+            "type": "java",
+            "name": "Ape_6_y_7",
+            "request": "launch",
+            "mainClass": "Ape_6_y_7",
+            "projectName": "Scripts C_378048b6"
+        },
+        {
+            "type": "java",
             "name": "Hola",
             "request": "launch",
             "mainClass": "Hola",
