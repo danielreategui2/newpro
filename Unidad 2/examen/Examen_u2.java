@@ -1,4 +1,3 @@
-package examen;
 import java.util.Scanner;
 
 public class Examen_u2 {
