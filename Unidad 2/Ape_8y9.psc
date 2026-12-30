@@ -1,4 +1,3 @@
-
 Algoritmo Ape_8y9
     Definir eje_x, eje_y, long, angulo Como Real
     Definir coordenadas, caracter_, dato1, dato2, direccion Como Cadena
